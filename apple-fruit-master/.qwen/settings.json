@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn *)",
+      "Bash(dir *)",
+      "Bash(javac *)",
+      "Bash(java *)",
+      "Bash(del *)",
+      "Bash(mysql *)",
+      "Bash(where *)",
+      "Bash(netstat *)",
+      "Bash(findstr *)"
+    ]
+  },
+  "$version": 3
+}
